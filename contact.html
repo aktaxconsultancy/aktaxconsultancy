@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact AK Firms — book a free consultation with our chartered accountants. Office address, phone, email, and map." />
+  <title>Contact Us | AK Firms — Chartered Accountants</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><i class="fa-solid fa-building-columns"></i> AK <span class="accent">Firms</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="has-dropdown">
+            <a href="services.html" data-toggle="dropdown" aria-haspopup="true">Services <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="services-pages/bookkeeping.html"><i class="fa-solid fa-book"></i>&nbsp; Bookkeeping</a></li>
+              <li><a href="services-pages/auditing.html"><i class="fa-solid fa-magnifying-glass-chart"></i>&nbsp; Auditing</a></li>
+              <li><a href="services-pages/outsourcing.html"><i class="fa-solid fa-handshake"></i>&nbsp; Outsourcing</a></li>
+              <li><a href="services-pages/tax-planning.html"><i class="fa-solid fa-file-invoice-dollar"></i>&nbsp; Tax Planning</a></li>
+              <li><a href="services-pages/investment-advisory.html"><i class="fa-solid fa-chart-line"></i>&nbsp; Investment Advisory</a></li>
+              <li><a href="services-pages/payroll-services.html"><i class="fa-solid fa-money-check-dollar"></i>&nbsp; Payroll Services</a></li>
+              <li><a href="services-pages/financial-restructuring.html"><i class="fa-solid fa-scale-balanced"></i>&nbsp; Financial Restructuring</a></li>
+              <li><a href="services-pages/returns-filing.html"><i class="fa-solid fa-file-lines"></i>&nbsp; Returns Filing</a></li>
+              <li><a href="services-pages/other-services.html"><i class="fa-solid fa-briefcase"></i>&nbsp; Other Services</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#why-us">Why Choose Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="nav-cta"><a href="contact.html" class="btn btn-gold">Book Consultation <i class="fa-solid fa-arrow-right"></i></a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Have a question or ready to get started? Let's talk.</p>
+        <div class="breadcrumbs"><a href="index.html">Home</a> &rsaquo; Contact</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left: Info card -->
+          <aside class="contact-info reveal">
+            <h3>Get in Touch</h3>
+            <p>We'd love to hear about your business. Fill out the form and we'll respond within one business day.</p>
+            <ul class="contact-list">
+              <li>
+                <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div><strong>Office</strong><span>101, Horizon Towers, MG Road,<br>Bengaluru 560001, India</span></div>
+              </li>
+              <li>
+                <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                <div><strong>Phone</strong><span>+91 98765 43210</span></div>
+              </li>
+              <li>
+                <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                <div><strong>Email</strong><span>hello@akfirms.com</span></div>
+              </li>
+              <li>
+                <div class="icon"><i class="fa-solid fa-clock"></i></div>
+                <div><strong>Business Hours</strong><span>Mon–Sat: 9:00 AM – 7:00 PM<br>Sun: Closed</span></div>
+              </li>
+            </ul>
+            <div class="socials" style="margin-top:1.5rem;">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </aside>
+
+          <!-- Right: Form -->
+          <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+            <h3>Book a Free Consultation</h3>
+            <p class="form-sub">Tell us a bit about what you need — we'll get back within one business day.</p>
+
+            <div class="form-success" role="status" aria-live="polite">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Thanks for reaching out! We'll be in touch shortly.</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group" data-validate="required">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+                <span class="error">Please enter your name.</span>
+              </div>
+              <div class="form-group" data-validate="email">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                <span class="error">Please enter a valid email.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group" data-validate="phone">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 9876543210" required>
+                <span class="error">Please enter a valid phone number.</span>
+              </div>
+              <div class="form-group" data-validate="required">
+                <label for="service">Service Interested In</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option value="bookkeeping">Bookkeeping</option>
+                  <option value="auditing">Auditing</option>
+                  <option value="outsourcing">Outsourcing</option>
+                  <option value="tax-planning">Tax Planning</option>
+                  <option value="investment-advisory">Investment Advisory</option>
+                  <option value="payroll">Payroll Services</option>
+                  <option value="restructuring">Financial Restructuring</option>
+                  <option value="returns-filing">Returns Filing</option>
+                  <option value="other">Other Services</option>
+                </select>
+                <span class="error">Please select a service.</span>
+              </div>
+            </div>
+
+            <div class="form-group" data-validate="required">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your business and what you need help with…" required></textarea>
+              <span class="error">Please enter a message.</span>
+            </div>
+
+            <button type="submit" class="btn btn-gold">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+
+        <!-- Map -->
+        <div class="map-wrap reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15552.87!2d77.60!3d12.97!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sMG%20Road%2C%20Bengaluru!5e0!3m2!1sen!2sin!4v1700000000000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="AK Firms Office Location"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><i class="fa-solid fa-building-columns"></i> AK <span class="accent">Firms</span></a>
+          <p>A full-service chartered accountancy practice delivering audit, tax, advisory, and outsourcing excellence since 2005.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="index.html#why-us">Why Choose Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services-pages/bookkeeping.html">Bookkeeping</a></li>
+            <li><a href="services-pages/auditing.html">Auditing</a></li>
+            <li><a href="services-pages/tax-planning.html">Tax Planning</a></li>
+            <li><a href="services-pages/payroll-services.html">Payroll</a></li>
+            <li><a href="services-pages/returns-filing.html">Returns Filing</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <p><i class="fa-solid fa-location-dot"></i><span>101, Horizon Towers, MG Road,<br>Bengaluru 560001, India</span></p>
+          <p><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></p>
+          <p><i class="fa-solid fa-envelope"></i><span>hello@akfirms.com</span></p>
+          <p><i class="fa-solid fa-clock"></i><span>Mon–Sat: 9:00 AM – 7:00 PM</span></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span data-year>2026</span> AK Firms Chartered Accountants. All rights reserved. · <a href="#">Privacy Policy</a> · <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+</html>

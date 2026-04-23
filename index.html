@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AK Firms — Chartered Accountants. Trusted financial expertise in audit, tax, advisory, bookkeeping, and more." />
+  <title>AK Firms | Chartered Accountants — Trusted Financial Expertise</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============== NAVBAR ============== -->
+  <header class="navbar" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="AK Firms home">
+        <i class="fa-solid fa-building-columns"></i>
+        AK <span class="accent">Firms</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="has-dropdown">
+            <a href="services.html" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Services <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown" role="menu">
+              <li><a href="services-pages/bookkeeping.html"><i class="fa-solid fa-book"></i>&nbsp; Bookkeeping</a></li>
+              <li><a href="services-pages/auditing.html"><i class="fa-solid fa-magnifying-glass-chart"></i>&nbsp; Auditing</a></li>
+              <li><a href="services-pages/outsourcing.html"><i class="fa-solid fa-handshake"></i>&nbsp; Outsourcing</a></li>
+              <li><a href="services-pages/tax-planning.html"><i class="fa-solid fa-file-invoice-dollar"></i>&nbsp; Tax Planning</a></li>
+              <li><a href="services-pages/investment-advisory.html"><i class="fa-solid fa-chart-line"></i>&nbsp; Investment Advisory</a></li>
+              <li><a href="services-pages/payroll-services.html"><i class="fa-solid fa-money-check-dollar"></i>&nbsp; Payroll Services</a></li>
+              <li><a href="services-pages/financial-restructuring.html"><i class="fa-solid fa-scale-balanced"></i>&nbsp; Financial Restructuring</a></li>
+              <li><a href="services-pages/returns-filing.html"><i class="fa-solid fa-file-lines"></i>&nbsp; Returns Filing</a></li>
+              <li><a href="services-pages/other-services.html"><i class="fa-solid fa-briefcase"></i>&nbsp; Other Services</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#why-us">Why Choose Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="nav-cta"><a href="contact.html" class="btn btn-gold">Book Consultation <i class="fa-solid fa-arrow-right"></i></a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <!-- ============== HERO ============== -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-inner">
+        <span class="eyebrow">Chartered Accountants · Est. 2005</span>
+        <h1>Trusted Financial Expertise for Your <span>Business Growth</span></h1>
+        <p class="lead">From audit and tax to advisory and outsourcing — AK Firms delivers precise, proactive, and personalised accounting solutions that help you make confident financial decisions.</p>
+        <div class="hero-ctas">
+          <a href="services.html" class="btn btn-gold">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="contact.html" class="btn btn-outline">Contact Us <i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== STATS ============== -->
+    <section class="section" aria-label="Key statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <i class="fa-solid fa-award"></i>
+            <span class="stat-number" data-target="20" data-suffix="+">0</span>
+            <span class="stat-label">Years of Experience</span>
+          </div>
+          <div class="stat-card reveal delay-1">
+            <i class="fa-solid fa-users"></i>
+            <span class="stat-number" data-target="850" data-suffix="+">0</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-card reveal delay-2">
+            <i class="fa-solid fa-briefcase"></i>
+            <span class="stat-number" data-target="1200" data-suffix="+">0</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-card reveal delay-3">
+            <i class="fa-solid fa-user-tie"></i>
+            <span class="stat-number" data-target="45" data-suffix="+">0</span>
+            <span class="stat-label">Team Members</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== ABOUT SNIPPET ============== -->
+    <section class="section bg-gray" id="about">
+      <div class="container about-snippet">
+        <div class="about-image reveal" aria-hidden="true"></div>
+        <div class="reveal delay-1">
+          <span class="eyebrow">About AK Firms</span>
+          <h2>Two decades of delivering financial clarity & confidence</h2>
+          <p>AK Firms is a full-service chartered accountancy practice trusted by entrepreneurs, SMEs, and corporates across industries. Our multi-disciplinary team combines deep technical expertise with an advisory mindset.</p>
+          <p>We believe good accounting is more than compliance — it's a compass for growth. That's why our partners stay hands-on from day one.</p>
+          <ul class="about-features">
+            <li><i class="fa-solid fa-circle-check"></i> ICAI-registered partners with Big-4 experience</li>
+            <li><i class="fa-solid fa-circle-check"></i> Cloud-first, paperless accounting workflows</li>
+            <li><i class="fa-solid fa-circle-check"></i> Transparent pricing — no hidden fees</li>
+            <li><i class="fa-solid fa-circle-check"></i> Dedicated relationship manager for every client</li>
+          </ul>
+          <a href="about.html" class="btn btn-navy" style="margin-top:1.25rem;">Learn More About Us <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SERVICES ============== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What We Offer</span>
+          <h2>Comprehensive Services Under One Roof</h2>
+          <p>End-to-end financial solutions tailored to your business stage, industry and ambitions.</p>
+        </div>
+
+        <div class="services-grid">
+          <a href="services-pages/bookkeeping.html" class="service-card reveal">
+            <div class="icon-wrap"><i class="fa-solid fa-book"></i></div>
+            <h3>Bookkeeping</h3>
+            <p>Accurate, real-time ledgers and financial records managed on leading cloud platforms for total visibility.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/auditing.html" class="service-card reveal delay-1">
+            <div class="icon-wrap"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3>Auditing</h3>
+            <p>Statutory, internal, tax, and management audits that uncover risks and strengthen governance.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/outsourcing.html" class="service-card reveal delay-2">
+            <div class="icon-wrap"><i class="fa-solid fa-handshake"></i></div>
+            <h3>Outsourcing</h3>
+            <p>Scale your finance function without scaling your overhead — backed by reliable, secure offshore teams.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/tax-planning.html" class="service-card reveal">
+            <div class="icon-wrap"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h3>Tax Planning</h3>
+            <p>Proactive tax strategies that optimise liability, stay compliant and protect shareholder value.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/investment-advisory.html" class="service-card reveal delay-1">
+            <div class="icon-wrap"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Investment Advisory</h3>
+            <p>Research-backed guidance for wealth creation, portfolio design and capital allocation decisions.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/payroll-services.html" class="service-card reveal delay-2">
+            <div class="icon-wrap"><i class="fa-solid fa-money-check-dollar"></i></div>
+            <h3>Payroll Services</h3>
+            <p>End-to-end payroll processing with statutory compliance — PF, ESI, PT, TDS and more.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/financial-restructuring.html" class="service-card reveal">
+            <div class="icon-wrap"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>Financial Restructuring</h3>
+            <p>Turnaround plans, debt restructuring, and capital reorganisation for sustainable recovery.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/returns-filing.html" class="service-card reveal delay-1">
+            <div class="icon-wrap"><i class="fa-solid fa-file-lines"></i></div>
+            <h3>Returns Filing</h3>
+            <p>Timely GST, Income Tax, TDS and ROC filings — done right the first time, every time.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="services-pages/other-services.html" class="service-card reveal delay-2">
+            <div class="icon-wrap"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>Other Services</h3>
+            <p>Company incorporation, startup advisory, FEMA, virtual CFO, and specialised consulting.</p>
+            <span class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== WHY CHOOSE US ============== -->
+    <section class="section bg-gray" id="why-us">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Choose AK Firms</span>
+          <h2>Partners You Can Rely On</h2>
+          <p>We combine rigour, responsiveness, and relationships to deliver outcomes that matter.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box reveal"><i class="fa-solid fa-user-graduate"></i><h3>Expert Team</h3><p>Qualified chartered accountants, tax lawyers, and domain specialists on every engagement.</p></div>
+          <div class="feature-box reveal delay-1"><i class="fa-solid fa-shield-halved"></i><h3>Confidentiality</h3><p>ISO-aligned data handling and strict NDAs to protect your financial information end-to-end.</p></div>
+          <div class="feature-box reveal delay-2"><i class="fa-solid fa-clock"></i><h3>Timely Service</h3><p>On-time filings, audits and deliverables — with milestones tracked and shared transparently.</p></div>
+          <div class="feature-box reveal"><i class="fa-solid fa-sack-dollar"></i><h3>Affordable Pricing</h3><p>Clear, tiered fee structures designed for startups, SMEs, and enterprise-scale clients alike.</p></div>
+          <div class="feature-box reveal delay-1"><i class="fa-solid fa-headset"></i><h3>24/7 Support</h3><p>Access your dedicated relationship manager anytime — across email, phone, or WhatsApp.</p></div>
+          <div class="feature-box reveal delay-2"><i class="fa-solid fa-trophy"></i><h3>Proven Track Record</h3><p>850+ clients served, zero regulatory disputes, and industry recognition since 2005.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== TESTIMONIALS ============== -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Client Stories</span>
+          <h2>What Our Clients Say</h2>
+          <p>Real words from the people and businesses we're proud to serve.</p>
+        </div>
+
+        <div class="slider reveal" aria-roledescription="carousel">
+          <button class="slider-btn prev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="slider-track">
+            <div class="slides">
+              <article class="slide">
+                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="quote">AK Firms transformed our month-end close from a ten-day scramble to a clean three-day cycle. Their audit team caught issues our internal finance had missed for two years.</p>
+                <div class="stars">★ ★ ★ ★ ★</div>
+                <div class="author">Priya Narayanan</div>
+                <div class="role">CFO, Meridian Logistics</div>
+              </article>
+              <article class="slide">
+                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="quote">As a fast-growing startup we needed a CA partner who could scale with us. The virtual CFO engagement has been a complete game-changer for our fundraising conversations.</p>
+                <div class="stars">★ ★ ★ ★ ★</div>
+                <div class="author">Arjun Reddy</div>
+                <div class="role">Founder & CEO, NorthBridge Tech</div>
+              </article>
+              <article class="slide">
+                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="quote">The tax planning team saved us over ₹ 42 lakhs in legitimate optimisations last year alone. Responsive, transparent, and genuinely invested in our business.</p>
+                <div class="stars">★ ★ ★ ★ ★</div>
+                <div class="author">Vikram Shah</div>
+                <div class="role">Managing Director, Shah & Sons Exports</div>
+              </article>
+              <article class="slide">
+                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="quote">From GST filings to ROC compliance, everything just runs on time without us chasing. That alone is worth the engagement — but the advisory value on top is exceptional.</p>
+                <div class="stars">★ ★ ★ ★ ★</div>
+                <div class="author">Meera Iyer</div>
+                <div class="role">Director, Iyer Foods Pvt. Ltd.</div>
+              </article>
+            </div>
+          </div>
+          <button class="slider-btn next" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider-dots" role="tablist"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== CTA STRIP ============== -->
+    <section class="cta-strip">
+      <div class="container">
+        <div class="reveal">
+          <h2>Ready to Take Control of Your Finances?</h2>
+          <p>Book a complimentary 30-minute consultation with one of our partners today.</p>
+          <a href="contact.html" class="btn btn-gold">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><i class="fa-solid fa-building-columns"></i> AK <span class="accent">Firms</span></a>
+          <p>A full-service chartered accountancy practice delivering audit, tax, advisory, and outsourcing excellence since 2005.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="index.html#why-us">Why Choose Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services-pages/bookkeeping.html">Bookkeeping</a></li>
+            <li><a href="services-pages/auditing.html">Auditing</a></li>
+            <li><a href="services-pages/tax-planning.html">Tax Planning</a></li>
+            <li><a href="services-pages/payroll-services.html">Payroll</a></li>
+            <li><a href="services-pages/returns-filing.html">Returns Filing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <p><i class="fa-solid fa-location-dot"></i><span>101, Horizon Towers, MG Road,<br>Bengaluru 560001, India</span></p>
+          <p><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></p>
+          <p><i class="fa-solid fa-envelope"></i><span>hello@akfirms.com</span></p>
+          <p><i class="fa-solid fa-clock"></i><span>Mon–Sat: 9:00 AM – 7:00 PM</span></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span data-year>2026</span> AK Firms Chartered Accountants. All rights reserved. · <a href="#">Privacy Policy</a> · <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
