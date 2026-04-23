@@ -47,30 +47,37 @@
   }
   if (overlay) overlay.addEventListener('click', closeMenu);
 
-  // Close menu when a link is tapped (mobile)
+  // Handle clicks inside nav (mobile toggle, and auto-close on navigation)
   document.querySelectorAll('.nav-menu a').forEach(a => {
     a.addEventListener('click', (e) => {
+      const isMobile = window.innerWidth <= 980;
       const parent = a.parentElement;
-      // On mobile, dropdown parent should toggle, not navigate
-      if (window.innerWidth <= 980 && parent && parent.classList.contains('has-dropdown')) {
-        // If click target is the top-level "Services" link, expand instead of following
-        if (a.getAttribute('aria-haspopup') === 'true' || a.dataset.toggle === 'dropdown') {
-          e.preventDefault();
-          parent.classList.toggle('open');
-          return;
-        }
+      const isTopLevelDropdownToggle =
+        parent && parent.classList.contains('has-dropdown') &&
+        (a.dataset.toggle === 'dropdown' || a.getAttribute('aria-haspopup') === 'true');
+
+      if (isMobile && isTopLevelDropdownToggle) {
+        e.preventDefault();
+        const isOpen = parent.classList.toggle('open');
+        a.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        return;
       }
-      if (window.innerWidth <= 980 && !parent.classList.contains('has-dropdown')) {
-        closeMenu();
-      } else if (window.innerWidth <= 980 && a.closest('.dropdown')) {
-        closeMenu();
-      }
+
+      // Any other link tapped on mobile — navigate + close the drawer
+      if (isMobile) closeMenu();
     });
   });
 
-  // Close menu on resize up
+  // Close menu & reset dropdown state when resizing up to desktop
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 980) closeMenu();
+    if (window.innerWidth > 980) {
+      closeMenu();
+      document.querySelectorAll('.has-dropdown.open').forEach(d => {
+        d.classList.remove('open');
+        const a = d.querySelector(':scope > a');
+        if (a) a.setAttribute('aria-expanded', 'false');
+      });
+    }
   });
 
   /* ---------- Scroll to top ---------- */
